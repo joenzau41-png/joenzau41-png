@@ -124,8 +124,6 @@ Data Science Bootcamp | March 2026 – September 2026
 
 Graduated: December 2026
 
-**Diploma in ICT and Business**
-
 January 2022 – November 2024
 
 ---
@@ -156,5 +154,25 @@ I'm always interested in connecting with fellow data professionals, collaboratin
 **"Turning curiosity into insights, and insights into impact."**
 
 ### JOEL NZAU KALOKI
+
+
+---
+
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
+
+<div align="center">
+
+<img width="48%" src="https://github-stats-extended.vercel.app/api?username=joenzau41-png&show_icons=true&bg_color=0D0D0D&title_color=D6B15E&text_color=FFFFFF&icon_color=D6B15E&border_color=5C4A28" />
+
+<img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=joenzau41-png&layout=compact&bg_color=0D0D0D&title_color=D6B15E&text_color=FFFFFF&border_color=5C4A28" />
+
+</div>
+
+<div align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=joenzau41-png&background=0D0D0D&ring=D6B15E&fire=FFD700&currStreakLabel=D6B15E&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA&border=5C4A28" />
+
+</div>
+
 
 </div>
