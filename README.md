@@ -1,5 +1,11 @@
 
 <div align="center">
+  <img src="profile-banner.png" width="100%" alt="Joel Nzau Kaloki - Data Scientist" />
+</div>
+
+---
+
+<div align="center">
 
 # JOEL NZAU KALOKI
 
